@@ -13,9 +13,9 @@ run:
 
 $  make patch flash
 
-to update esp-idf and esp-lwip with changes to enable PPPD server and have a clean build.
+to update esp-idf and esp-lwip with changes to enable PPPD server and have an error-free build.
 
-You will need to enable PPP support and PPP server support in the framework configuration:
+You will need to enable PPP Support and PPP Server Support in the framework configuration:
 
 Component config  --->  LWIP  ---> Enable PPP support (new/experimental)  --->   Enable PPP server support (new/experimental) 
 
