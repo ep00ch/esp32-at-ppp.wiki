@@ -26,3 +26,7 @@ If you want, you can unpatch the source with:
 $  `make unpatch`
 
 [Full espressif AT command documentation](https://www.espressif.com/sites/default/files/documentation/ESP32_AT_Instruction_Set_and_Examples__EN.pdf)
+
+![PPP dev environment](https://3.bp.blogspot.com/-r_kUN84OM0U/XAGyiSAAhtI/AAAAAAAAAzs/5gzK6hGc1u0ir5XfvfUbOHhJWNA4scqXgCLcBGAs/s1600/IMG_9632.jpg)
+
+![Mac OS X PPP connection to ESP32](https://2.bp.blogspot.com/-1X2OFlZEgq4/XAGyipxiFxI/AAAAAAAAAzw/UKBzuZ4lc0gsqjcBNsIhCU4JQIR5sgMswCLcBGAs/s1600/IMG_9633.jpg)
