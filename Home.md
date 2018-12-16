@@ -1,6 +1,6 @@
 # This Fork
 
-Contains code to run a mini webbrowser from [Contiki](https://github.com/contiki-os/contiki) that is modified to use the ESP32 web client. This adds SSL (https) support.
+Contains code to run a mini VT52/VT100 webbrowser from [Contiki](https://github.com/contiki-os/contiki) that is modified to use the ESP32 web client. This adds SSL (https) support.
 
 * AT+WEB  :    start the web browser.
 * AT+WEB= :    \<URI\>  download and parse webpage at URI.
@@ -38,3 +38,9 @@ $  `make unpatch`
 ![PPP dev environment](https://3.bp.blogspot.com/-r_kUN84OM0U/XAGyiSAAhtI/AAAAAAAAAzs/5gzK6hGc1u0ir5XfvfUbOHhJWNA4scqXgCLcBGAs/s1600/IMG_9632.jpg)
 
 ![Mac OS X PPP connection to ESP32](https://2.bp.blogspot.com/-1X2OFlZEgq4/XAGyipxiFxI/AAAAAAAAAzw/UKBzuZ4lc0gsqjcBNsIhCU4JQIR5sgMswCLcBGAs/s1600/IMG_9633.jpg)
+
+![Terminal.app surfing the web]
+(https://3.bp.blogspot.com/-Lz-l51uhK1k/XBPsvUG2uRI/AAAAAAAAA0g/BWxF_3CpITYsSY0LGJD88vdk2reGKmW4QCPcBGAYYCw/s1600/IMG_9729.jpg)
+
+![Apple II emulator surfing the web]
+(https://3.bp.blogspot.com/-5PJOE-SezJo/XBP-eZwKuuI/AAAAAAAAA00/tSwwG9KHZysb6M4RjNSWCQ52lWRA-waVgCLcBGAs/s1600/esp32-contiki.jpeg)
