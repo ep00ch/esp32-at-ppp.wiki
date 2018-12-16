@@ -1,4 +1,12 @@
 # This Fork
+
+Contains code to run a mini webbrowser from [Contiki](https://github.com/contiki-os/contiki) that is modified to use the ESP32 web client. This adds SSL (https) support.
+
+* AT+WEB  :    start the web browser.
+* AT+WEB= :    \<URI\>  download and parse webpage at URI.
+* AT+GET= :    \<URI\>  download raw file at URI.
+
+
 Contains code to use lwip PPP client or server.
 
 * AT+PPPD      Standard way to start PPP.
