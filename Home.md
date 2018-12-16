@@ -39,8 +39,6 @@ $  `make unpatch`
 
 ![Mac OS X PPP connection to ESP32](https://2.bp.blogspot.com/-1X2OFlZEgq4/XAGyipxiFxI/AAAAAAAAAzw/UKBzuZ4lc0gsqjcBNsIhCU4JQIR5sgMswCLcBGAs/s1600/IMG_9633.jpg)
 
-![Terminal.app surfing the web]
-(https://3.bp.blogspot.com/-Lz-l51uhK1k/XBPsvUG2uRI/AAAAAAAAA0g/BWxF_3CpITYsSY0LGJD88vdk2reGKmW4QCPcBGAYYCw/s1600/IMG_9729.jpg)
+![Terminal.app surfing the web](https://3.bp.blogspot.com/-Lz-l51uhK1k/XBPsvUG2uRI/AAAAAAAAA0g/BWxF_3CpITYsSY0LGJD88vdk2reGKmW4QCPcBGAYYCw/s1600/IMG_9729.jpg)
 
-![Apple II emulator surfing the web]
-(https://3.bp.blogspot.com/-5PJOE-SezJo/XBP-eZwKuuI/AAAAAAAAA00/tSwwG9KHZysb6M4RjNSWCQ52lWRA-waVgCLcBGAs/s1600/esp32-contiki.jpeg)
+![Apple II emulator surfing the web](https://3.bp.blogspot.com/-5PJOE-SezJo/XBP-eZwKuuI/AAAAAAAAA00/tSwwG9KHZysb6M4RjNSWCQ52lWRA-waVgCLcBGAs/s1600/esp32-contiki.jpeg)
